@@ -1,0 +1,74 @@
+# Byte‑compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.cover
+*.py,cover
+.cache
+.pytest_cache/
+.coverage
+coverage.xml
+
+# MyPy / Pylint / type checking
+.mypy_cache/
+.dmypy.json
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Environment configuration files
+.env
+.env.*
+local_settings.py
+settings_local.py
+
+# Database files (if using sqlite etc.)
+*.sqlite3
+*.db
+
+# Others (images, large binaries) if not part of source
+# images/
+# media/
+# staticfiles/
+
